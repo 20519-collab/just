@@ -10,7 +10,7 @@ st.title("😷 서울시 구별 시간별 (초)미세먼지 시각화 (2025년)"
 @st.cache_data
 def load_data():
     # 파일 인코딩 에러 발생 시 encoding='cp949' 또는 'euc-kr'로 변경하세요.
-    df = pd.read_csv("서울시 시간별 (초)미세먼지_2025년.csv", encoding="utf-8")
+    df = pd.read_csv("dust data", encoding="utf-8")
     
     # 일시 컬럼을 날짜/시간 형식으로 변환하고 정렬
     df['일시'] = pd.to_datetime(df['일시'])
