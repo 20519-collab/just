@@ -11,7 +11,7 @@ st.title("😷 서울시 구별 (초)미세먼지 시각화 대시보드")
 @st.cache_data
 def load_data():
     # 파일 이름을 실제 가지고 계신 파일명으로 수정했습니다!
-    file_name = "서울시 시간별 (초)미세먼지_2025년.csv"
+    file_name = "dustdata.csv"
     
     # [진단 1] 파일이 폴더에 실제로 존재하는지 확인
     if not os.path.exists(file_name):
